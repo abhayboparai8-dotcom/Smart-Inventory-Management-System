@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <script>
+        lucide.createIcons();
+    </script>
+
+    <!-- ─── BACKGROUND BLOBS ─── -->
+    <div class="bg_blobs">
+        <div class="blob blob_1"></div>
+        <div class="blob blob_2"></div>
+        <div class="blob blob_3"></div>
+    </div>
+
+    <!-- ─── STAR LAYERS ─── -->
+    <div class="stars stars_small"></div>
+    <div class="stars stars_medium"></div>
+    <div class="stars stars_large"></div>
+
+    <!-- ══════════════════════════════════════
+         NAVBAR
+    ══════════════════════════════════════ -->
+    <nav class="nav_bar">
+        <div class="nav_logo">
+            <img src="Stockly.png" alt="Stockly logo">
+            <span>Stock<em>ly</em></span>
+        </div>
+        <ul class="nav_links">
+            <li><a href="index.html"><i data-lucide="house"></i> Home</a></li>
+
+            <li><a href="service.html"><i data-lucide="briefcase-business"></i> Services</a></li>
+
+            <li><a href="Features.html"><i data-lucide="sparkles"></i> Features</a></li>
+
+            <li><a href="pricing.html"><i data-lucide="badge-dollar-sign"></i> Pricing</a></li>
+
+            <li><a href="about.html"><i data-lucide="user-round"></i> About</a></li>
+
+            <li><a href="blog.html"><i data-lucide="file-text"></i> Blog</a></li>
+
+            <li><a href="contact.html"><i data-lucide="mail"></i> Contact</a></li>
+            <!-- <li><a href="#">Home</a></li>
+            <li><a href="Features.html">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li> -->
+        </ul>
+        <div class="nav_cta">
+            <button class="btn_outline">Log In</button>
+            <button class="btn_primary">Get Started</button>
+        </div>
+    </nav>
+
+    <section class="page_hero">
+        <div class="page_hero_inner">
+            <p class="section_label animate_fadein" style="--delay:0s">What we do</p>
+            <h1 class="animate_fadein" style="--delay:0.1s">Inventory services built for <span>real businesses</span></h1>
+            <p class="animate_fadein" style="--delay:0.25s">From setup to scale — Stockly offers every service your business needs to run inventory intelligently, accurately, and without the stress.</p>
+        </div>
+    </section>
+
+    <section class="services_intro animate_slideup" style="--delay:0s">
+        <div class="services_intro_text">
+            <span class="feature_block_tag">Our Approach</span>
+            <h2>More than software — a complete inventory solution</h2>
+            <p>Most tools give you a dashboard and leave you to figure out the rest. Stockly is different — we combine intelligent software with onboarding support, training, and ongoing guidance so your team actually gets value from day one.</p>
+            <p>Whether you're managing 50 SKUs from a spare room or 50,000 SKUs across multiple warehouses, our services scale with you.</p>
+            <div class="services_intro_badge">
+                <span class="badge_chip">Real-Time Tracking</span>
+                <span class="badge_chip">Dedicated Onboarding</span>
+                <span class="badge_chip">AI Forecasting</span>
+                <span class="badge_chip">Priority Support</span>
+        </div>
+        <div class="services_intro_visual">
+            <div class="services_mini_stat">
+                 <div class="sms_icon">📦</div>
+                <div class="sms_text"><strong>Product Catalogue Setup</strong><span>    Complete in under 10 minutes</span></div>
+            </div>
+            <div class="services_mini_stat">
+                <div class="sms_icon">🔄</div>
+                <div class="sms_text"><strong>Live Sync Active</strong><span>    All stock counts updated in real time</span></div>
+            </div>
+            <div class="services_mini_stat">
+                <div class="sms_icon">📊</div>
+                <div class="sms_text"><strong>First Report Generated</strong><span>    Inventory valuation ready to export</span></div>
+            </div>
+            <div class="services_mini_stat">
+                <div class="sms_icon">🤖</div>
+                <div class="sms_text"><strong>AI Recommendations On</strong><span>    Reorder suggestions active</span></div>
+
+            </div>
+
+        </div>
+    </section>
+    <!-- SERVICE CARDS -->
+    <section class="services_grid_section">
+        <p class="section_label" style="text-align:left">Core Services</p>
+        <h2 class="section_title" style="text-align:left;margin-bottom:36px">Everything under one roof</h2>
+ 
+        <div class="services_grid">
+            <div class="service_card animate_slideup" style="--delay:0s">
+                <div class="service_card_icon">⚙️</div>
+                <h3>Implementation & Setup</h3>
+                <p>Our team handles your complete onboarding — product import, user setup, supplier configuration, and system settings — so you're live in hours, not weeks.</p>
+                <span class="service_card_link">Learn more →</span>
+            </div>
+            <div class="service_card animate_slideup" style="--delay:0.08s">
+                <div class="service_card_icon">📡</div>
+                <h3>Real-Time Inventory Tracking</h3>
+                <p>Stockly syncs every stock movement the moment it happens — purchases, sales, transfers, returns. One live view for your whole operation.</p>
+                <span class="service_card_link">Learn more →</span>
+            </div>
+            <div class="service_card animate_slideup" style="--delay:0.16s">
+                <div class="service_card_icon">🔔</div>
+                <h3>Alert & Reorder Management</h3>
+                <p>We configure custom reorder thresholds per SKU and supplier, so your team gets notified at exactly the right moment — before a stockout, not after.</p>
+                <span class="service_card_link">Learn more →</span>
+            </div>
+            <div class="service_card animate_slideup" style="--delay:0s">
+                <div class="service_card_icon">📈</div>
+                <h3>Reporting & Analytics</h3>
+                <p>From daily summaries to deep inventory audits — we help you build the reports that matter for your business and schedule them automatically.</p>
+                <span class="service_card_link">Learn more →</span>
+            </div>
+            <div class="service_card animate_slideup" style="--delay:0.08s">
+                <div class="service_card_icon">🤝</div>
+                <h3>Supplier Relationship Tools</h3>
+                <p>Centralise all supplier contacts, pricing, lead times, and order history. Make better purchasing decisions with a complete vendor picture.</p>
+                <span class="service_card_link">Learn more →</span>
+            </div>
+            <div class="service_card animate_slideup" style="--delay:0.16s">
+                <div class="service_card_icon">🤖</div>
+                <h3>AI Demand Forecasting</h3>
+                <p>Our AI models analyse your sales history to predict future demand — so you buy the right quantity, at the right time, every time.</p>
+                <span class="service_card_link">Learn more →</span>
+            </div>
+        </div>
+    </section>
+ 
+    <!-- PROCESS -->
+    <section class="process_section">
+        <div class="process_inner">
+            <p class="section_label">How it works</p>
+            <h2 class="section_title">Up and running in 4 steps</h2>
+            <div class="process_steps">
+                <div class="process_step animate_slideup" style="--delay:0s">
+                    <div class="process_step_num">1</div>
+                    <h4>Sign Up</h4>
+                    <p>Create your account in under 2 minutes. No credit card required for the free plan.</p>
+                </div>
+                <div class="process_step animate_slideup" style="--delay:0.1s">
+                    <div class="process_step_num">2</div>
+                    <h4>Import Products</h4>
+                    <p>Upload your existing product list via CSV or add items manually one by one.</p>
+                </div>
+                <div class="process_step animate_slideup" style="--delay:0.2s">
+                    <div class="process_step_num">3</div>
+                    <h4>Configure Alerts</h4>
+                    <p>Set reorder levels per SKU. Stockly will notify you the moment stock gets low.</p>
+                </div>
+                <div class="process_step animate_slideup" style="--delay:0.3s">
+                    <div class="process_step_num">4</div>
+                    <h4>Go Live</h4>
+                    <p>Your team starts tracking. Stock updates flow in real time from that moment on.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <!-- CTA -->
+    <section class="cta_section animate_fadein" style="--delay:0s">
+        <h2>Ready to get started?</h2>
+        <p>Talk to our team — we'll recommend the right service plan for your business size and goals.</p>
+        <div class="cta_buttons">
+            <button class="btn_hero_primary" onclick="location.href='pricing.html'">View Pricing</button>
+            <button class="btn_hero_secondary" onclick="location.href='contact.html'">Book a Demo →</button>
+        </div>
+    </section>
+ 
+    <footer class="footer">
+        <span class="footer_logo">Stock<em>ly</em></span>
+        <span class="footer_copy">© 2025 Stockly. All rights reserved.</span>
+    </footer>
+ 
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in_view'); observer.unobserve(e.target); } });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.animate_slideup').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
+</body>
+
+</html>

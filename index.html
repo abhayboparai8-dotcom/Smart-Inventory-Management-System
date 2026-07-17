@@ -1,36 +1,19 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
-    <style>
-        .nav_bar{
-            display: flex;
-            width: 100%;
-            background-color: #0f1117;
-            align-items: center;
-            justify-content:space-between;
-            padding: 14px 20px;
-        }
-        .nav_bar a{
-            text-decoration: none;
-            font-size: 17px;
-            color: white;
-            list-style: none;
-        }
-
-    </style>
-</head>
+    </head>
 <body>
-   <div class="hero_wrap">
-        <div class="wave_grid_wrap">
-            <div class="wave_grid wave_grid_1"></div>
-            <div class="wave_grid wave_grid_2"></div>
-        </div>
-    <div class="nav_bar">
+ 
+
+    <nav class="nav_bar">
+        <div class="nav_logo">
         <img src="Stockly.png" alt="Stockly logo" style="height: 60px; width: auto;">
+        <span>Stock<em>ly</em></span>
+        </div>
         <ul class="nav-links">
             <li><a href="#">Home</a></li>
             <li><a href="#">Features</a></li>
@@ -44,19 +27,18 @@
 
         </div>
 
-    </div>
+    </nav>
 
-    <section class="hero">
-        <div class="hero_text">
-            <span class="hero_badge">✦ Smart Inventory · Real-Time Control</span>
+      <section class="hero">
+            <div class="hero_badge">✦ Smart Inventory Management</div>
             <h1>Inventory that runs <span>itself.</span></h1>
             <p>Stockly automates your stock tracking, eliminates manual errors, and gives you real-time visibility — so you focus on growing your business.</p>
             <div class="hero_buttons">
                 <button class="btn_hero_primary">Start Free Trial</button>
-                <button class="btn_hero_secondary">Watch demo →</button>
+                <button class="btn_hero_secondary">Watch Demo →</button>
             </div>
-
-        </div>
+        </section>
+    </div>
 
     </section>
      <div class="stats_row">
@@ -80,10 +62,383 @@
     <section class="dashboard_section">
         <p class="section_label">Live dashboard</p>
         <h2 class="section_title">Your warehouse, at a glance</h2>
-        <p class="section_sub"> Everything your team needs - on one screen</p>
+        <p class="section_sub"> Everything your team needs -- on one screen</p>
 
         <div class="dashboard_grid"></div>
+        <div class="dash_card">
+            <div class="dash_card_label">Total products</div>
+            <div class="dash_card_value">1284</div>
+            <div class="dash_card_meta">↑ 18 added this week</div>
+        </div>
+        <div class="dash_card">
+            <div class="dash_card_label">Low stock item</div>
+            <div class="dash_card_value">23</div>
+            <div class="dash_card_meta warn">⚠ Reorder recommended</div>
+        </div>
+        <div class="dash_card">
+            <div class="dash_card_label">Out of stock</div>
+            <div class="dash_card_value">4</div>
+            <div class="dash_card_meta danger">✕ Urgent attention</div>
+        </div>
+        <div class="dash_card">
+            <div class="dash_card_label">Stock value</div>
+            <div class="dash_card_value">₹8.4L</div>
+            <div class="dash_card_meta">↑ 6.4% vs last month</div>
+        </div>
+        <div class="dash_table_card">
+            <div class="dash_table_header">
+                <span class="dash_table_title">Recent Stock Movement</span>
+                <span class="dash_badge_green">Live</span>
+            </div>
+            <div class="dash_table_row">
+                <span class="dash_row_name">Wireless Keyboard</span>
+                <span class="dash_row_sku">Sku-0042</span>
+                <span class="dash_row_qty">214</span>
+                <span class="stock_badge ok">In stock</span>
+            </div>
+            <div class="dash_table_row">
+                <span class="dash_row_name">USB-C Hub 7-in-1</span>
+                <span class="dash_row_sku">Sku-0187</span>
+                <span class="dash_row_qty">18</span>
+                <span class="stock_badge low">Low stock</span>
+            </div>
+            <div class="dash_table_row">
+                <span class="dash_row_name">Laptop Stand pro</span>
+                <span class="dash_row_sku">Sku_0093</span>
+                <span class="dash_row_qty">0</span>
+                <span class="stock_badge critical">Out of stock</span>
+            </div>
+            <div class="dash_table_row">
+                <span class="dash_row_name">Mechanical mouse</span>
+                <span class="dash_row_sku">Sku_0311</span>
+                <span class="dash_row_qty">490</span>
+                <span class="stock_badge ok">In stock</span>
+            </div>
+            <div class="dash_table_row">
+                <span class="dash_row_name">Desh table organizer</span>
+                <span class="dash_row_sku">Sku_0256</span>
+                <span class="dash_row_qty">15</span>
+                <span class="stock_badge low">Low stock</span>
+            </div>
+        </div>
+    </section>
+    <section class="features_section">
+        <p class="section_label">Features</p>
+        <h2 class="section_title">Everything you need, nothing you don't</h2>
+        <p class="section_subject">Purpose-built for small and mid-sized businesses.</p>
+        <div class="features_grid">
+            <div class="feature_card">
+                <div class="feature_icon">📦</div>
+                <h3>Product management</h3>
+                <p>Add, edit, delete, and search products instantly. Keep your catalogue clean and up to date without manual spreadsheets.</p>
+            </div>
+            <div class="feature_card">
+                <div class="feature_icon">📊</div>
+                <h3>Real-Time Tracking</h3>
+                <p>Monitor stock levels live. Every purchase, sale, or transfer updates your inventory automatically — zero lag.</p>
+            </div>
+            <div class="feature_card">
+                <div class="feature_icon">🔔</div>
+                <h3>Smart Stock Alerts</h3>
+                <p>Get notified when stock drops below your reorder level. Never run out of your best-selling products again.</p>
+            </div>
+            <div class="feature_card">
+                <div class="feature_icon">🏭</div>
+                <h3>Supplier management</h3>
+                <p>Track all supplier details and order histories in one place. Build better vendor relationships with full visibility.</p>
+            </div>
+             <div class="feature_card">
+                <div class="feature_icon">📈</div>
+                <h3>Reports & Analytics</h3>
+                <p>Generate inventory, sales, and purchase reports instantly. Make smarter decisions backed by real data.</p>
+            </div>
+             <div class="feature_card">
+                <div class="feature_icon">🤖</div>
+                <h3>AI Demand Forecasting   </h3>
+                <p>Predict future stock needs using historical sales patterns. Let AI recommend what to reorder before you run short.</p>
+            </div>
+        </div>
 
     </section>
+    <section class="cta_section">
+        <h2>Ready to take control of your inventory?</h2>
+        <p>Join 10,000+ businesses already using Stockly to run smarter operations.</p>
+        <div class="cta_buttons">
+            <span class="btn_hero_primary">Start Free — No Credit Card</span>
+            <span class="btn_hero_secondary">Talk to Sales</span>
+        </div>
+    </section>
+    <footer class="footer">
+        <span class="footer_logo">Stock<em>ly</em></span>
+        <span class="footer_copy">© 2025 Stockly. All rights reserved.</span>
+    </footer>
 </body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stockly — Smart Inventory Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+
+    <!-- ─── BACKGROUND BLOBS ─── -->
+    <div class="bg_blobs">
+        <div class="blob blob_1"></div>
+        <div class="blob blob_2"></div>
+        <div class="blob blob_3"></div>
+    </div>
+
+    <!-- ─── STAR LAYERS ─── -->
+    <div class="stars stars_small"></div>
+    <div class="stars stars_medium"></div>
+    <div class="stars stars_large"></div>
+
+    <!-- ══════════════════════════════════════
+         NAVBAR
+    ══════════════════════════════════════ -->
+    <nav class="nav_bar">
+        <div class="nav_logo">
+            <img src="Stockly.png" alt="Stockly logo">
+            <span>Stock<em>ly</em></span>
+        </div>
+        <ul class="nav_links">
+            <li><a href="index.html"><i data-lucide="house"></i> Home</a></li>
+
+            <li><a href="service.html"><i data-lucide="briefcase-business"></i> Services</a></li>
+
+            <li><a href="Features.html"><i data-lucide="sparkles"></i> Features</a></li>
+
+            <li><a href="pricing.html"><i data-lucide="badge-dollar-sign"></i> Pricing</a></li>
+
+            <li><a href="about.html"><i data-lucide="user-round"></i> About</a></li>
+
+            <li><a href="blog.html"><i data-lucide="file-text"></i> Blog</a></li>
+
+            <li><a href="contact.html"><i data-lucide="mail"></i> Contact</a></li>
+            <!-- <li><a href="#">Home</a></li>
+            <li><a href="Features.html">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li> -->
+        </ul>
+        <div class="nav_cta">
+            <button class="btn_outline">Log In</button>
+            <button class="btn_primary">Get Started</button>
+        </div>
+    </nav>
+
+    <!-- ══════════════════════════════════════
+         HERO
+    ══════════════════════════════════════ -->
+    <div class="hero_wrap">
+
+        <!-- Wave grid sits behind hero text -->
+        <div class="wave_grid_wrap">
+            <div class="wave_grid wave_grid_1"></div>
+            <div class="wave_grid wave_grid_2"></div>
+        </div>
+
+        <section class="hero">
+            <div class="hero_badge animate_fadein" style="--delay: 0s">✦ Smart Inventory Management</div>
+            <h1 class="animate_fadein" style="--delay: 0.15s">Inventory that runs <span>itself.</span></h1>
+            <p class="animate_fadein" style="--delay: 0.3s">Stockly automates your stock tracking, eliminates manual
+                errors, and gives you real-time visibility — so you focus on growing your business.</p>
+            <div class="hero_buttons animate_fadein" style="--delay: 0.45s">
+                <button class="btn_hero_primary">Start Free Trial</button>
+                <button class="btn_hero_secondary">Watch Demo →</button>
+            </div>
+        </section>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         STATS ROW
+    ══════════════════════════════════════ -->
+    <div class="stats_row">
+        <div class="stat_item animate_slideup" style="--delay: 0s">
+            <span class="stat_number">10,000+</span>
+            <span class="stat_label">Businesses Onboarded</span>
+        </div>
+        <div class="stat_item animate_slideup" style="--delay: 0.1s">
+            <span class="stat_number">99.9%</span>
+            <span class="stat_label">Inventory Accuracy</span>
+        </div>
+        <div class="stat_item animate_slideup" style="--delay: 0.2s">
+            <span class="stat_number">40%</span>
+            <span class="stat_label">Reduction in Stockouts</span>
+        </div>
+        <div class="stat_item animate_slideup" style="--delay: 0.3s">
+            <span class="stat_number">3min</span>
+            <span class="stat_label">Average Setup Time</span>
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         DASHBOARD SECTION
+    ══════════════════════════════════════ -->
+    <section class="dashboard_section">
+        <p class="section_label animate_fadein" style="--delay: 0s">Live Dashboard</p>
+        <h2 class="section_title animate_fadein" style="--delay: 0.1s">Your warehouse, at a glance</h2>
+        <p class="section_sub animate_fadein" style="--delay: 0.2s">Everything your team needs — on one screen.</p>
+
+        <!-- Stat cards — INSIDE dashboard_grid -->
+        <div class="dashboard_grid">
+            <div class="dash_card animate_slideup" style="--delay: 0s">
+                <div class="dash_card_label">Total Products</div>
+                <div class="dash_card_value">1,284</div>
+                <div class="dash_card_meta">↑ 18 added this week</div>
+            </div>
+            <div class="dash_card animate_slideup" style="--delay: 0.1s">
+                <div class="dash_card_label">Low Stock Items</div>
+                <div class="dash_card_value">23</div>
+                <div class="dash_card_meta warn">⚠ Reorder recommended</div>
+            </div>
+            <div class="dash_card animate_slideup" style="--delay: 0.2s">
+                <div class="dash_card_label">Out of Stock</div>
+                <div class="dash_card_value">4</div>
+                <div class="dash_card_meta danger">✕ Urgent attention</div>
+            </div>
+            <div class="dash_card animate_slideup" style="--delay: 0.3s">
+                <div class="dash_card_label">Stock Value</div>
+                <div class="dash_card_value">₹8.4L</div>
+                <div class="dash_card_meta">↑ 6.2% vs last month</div>
+            </div>
+        </div>
+
+        <!-- Stock table -->
+        <div class="dash_table_card animate_slideup" style="--delay: 0.4s">
+            <div class="dash_table_header">
+                <span class="dash_table_title">Recent Stock Movement</span>
+                <span class="dash_badge_green">● Live</span>
+            </div>
+            <div class="dash_table_row">
+                <span class="dash_row_name">Wireless Keyboard</span>
+                <span class="dash_row_sku">SKU-0042</span>
+                <span class="dash_row_qty">214</span>
+                <span class="stock_badge ok">In Stock</span>
+            </div>
+            <div class="dash_table_row">
+                <span class="dash_row_name">USB-C Hub 7-in-1</span>
+                <span class="dash_row_sku">SKU-0187</span>
+                <span class="dash_row_qty">18</span>
+                <span class="stock_badge low">Low Stock</span>
+            </div>
+            <div class="dash_table_row">
+                <span class="dash_row_name">Laptop Stand Pro</span>
+                <span class="dash_row_sku">SKU-0093</span>
+                <span class="dash_row_qty">0</span>
+                <span class="stock_badge critical">Out of Stock</span>
+            </div>
+            <div class="dash_table_row">
+                <span class="dash_row_name">Mechanical Mouse</span>
+                <span class="dash_row_sku">SKU-0311</span>
+                <span class="dash_row_qty">430</span>
+                <span class="stock_badge ok">In Stock</span>
+            </div>
+            <div class="dash_table_row">
+                <span class="dash_row_name">Desk Cable Organizer</span>
+                <span class="dash_row_sku">SKU-0256</span>
+                <span class="dash_row_qty">12</span>
+                <span class="stock_badge low">Low Stock</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         FEATURES
+    ══════════════════════════════════════ -->
+    <section class="features_section">
+        <p class="section_label">Features</p>
+        <h2 class="section_title">Everything you need, nothing you don't</h2>
+        <p class="section_sub">Purpose-built for small and mid-sized businesses.</p>
+
+        <div class="features_grid">
+            <div class="feature_card animate_slideup" style="--delay: 0s">
+                <div class="feature_icon"></div>
+                <h3>Product Management</h3>
+                <p>Add, edit, delete, and search products instantly. Keep your catalogue clean and up to date without
+                    manual spreadsheets.</p>
+            </div>
+            <div class="feature_card animate_slideup" style="--delay: 0.1s">
+                <div class="feature_icon">📊</div>
+                <h3>Real-Time Tracking</h3>
+                <p>Monitor stock levels live. Every purchase, sale, or transfer updates your inventory automatically —
+                    zero lag.</p>
+            </div>
+            <div class="feature_card animate_slideup" style="--delay: 0.2s">
+                <div class="feature_icon">🔔</div>
+                <h3>Smart Stock Alerts</h3>
+                <p>Get notified when stock drops below your reorder level. Never run out of your best-selling products
+                    again.</p>
+            </div>
+            <div class="feature_card animate_slideup" style="--delay: 0.3s">
+                <div class="feature_icon">🏭</div>
+                <h3>Supplier Management</h3>
+                <p>Track all supplier details and order histories in one place. Build better vendor relationships with
+                    full visibility.</p>
+            </div>
+            <div class="feature_card animate_slideup" style="--delay: 0.4s">
+                <div class="feature_icon">📈</div>
+                <h3>Reports & Analytics</h3>
+                <p>Generate inventory, sales, and purchase reports instantly. Make smarter decisions backed by real
+                    data.</p>
+            </div>
+            <div class="feature_card animate_slideup" style="--delay: 0.5s">
+                <div class="feature_icon">🤖</div>
+                <h3>AI Demand Forecasting</h3>
+                <p>Predict future stock needs using historical sales patterns. Let AI recommend what to reorder before
+                    you run short.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         CTA
+    ══════════════════════════════════════ -->
+    <section class="cta_section animate_fadein" style="--delay: 0s">
+        <h2>Ready to take control of your inventory?</h2>
+        <p>Join 10,000+ businesses already using Stockly to run smarter operations.</p>
+        <div class="cta_buttons">
+            <button class="btn_hero_primary">Start Free — No Credit Card</button>
+            <button class="btn_hero_secondary">Talk to Sales →</button>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         FOOTER
+    ══════════════════════════════════════ -->
+    <footer class="footer">
+        <span class="footer_logo">Stock<em>ly</em></span>
+        <span class="footer_copy">© 2026 Stockly. All rights reserved.</span>
+    </footer>
+
+    <!-- ─── SCROLL ANIMATION OBSERVER ─── -->
+    <!-- Watches every .animate_slideup element.
+         The moment it enters the viewport, adds .in_view
+         which unpauses the CSS animation. Pure vanilla JS,
+         no libraries needed. -->
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in_view');
+                    observer.unobserve(entry.target); // fire once only
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.animate_slideup')
+            .forEach(el => observer.observe(el));
+    </script>
+
+</body>
+
 </html>
