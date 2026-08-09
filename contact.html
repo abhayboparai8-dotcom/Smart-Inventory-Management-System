@@ -1,64 +1,166 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contact — Stockly</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <script>
-        lucide.createIcons();
-    </script>
+    <div class="bg_blobs"><div class="blob blob_1"></div><div class="blob blob_2"></div><div class="blob blob_3"></div></div>
+    <div class="stars stars_small"></div><div class="stars stars_medium"></div><div class="stars stars_large"></div>
 
-    <!-- ─── BACKGROUND BLOBS ─── -->
-    <div class="bg_blobs">
-        <div class="blob blob_1"></div>
-        <div class="blob blob_2"></div>
-        <div class="blob blob_3"></div>
-    </div>
-
-    <!-- ─── STAR LAYERS ─── -->
-    <div class="stars stars_small"></div>
-    <div class="stars stars_medium"></div>
-    <div class="stars stars_large"></div>
-
-    <!-- ══════════════════════════════════════
-         NAVBAR
-    ══════════════════════════════════════ -->
     <nav class="nav_bar">
-        <div class="nav_logo">
-            <img src="Stockly.png" alt="Stockly logo">
-            <span>Stock<em>ly</em></span>
-        </div>
+        <div class="nav_logo"><img src="Stockly.png" alt="Stockly logo"><span>Stock<em>ly</em></span></div>
         <ul class="nav_links">
-            <li><a href="index.html"><i data-lucide="house"></i> Home</a></li>
-
-            <li><a href="service.html"><i data-lucide="briefcase-business"></i> Services</a></li>
-
-            <li><a href="Features.html"><i data-lucide="sparkles"></i> Features</a></li>
-
-            <li><a href="pricing.html"><i data-lucide="badge-dollar-sign"></i> Pricing</a></li>
-
-            <li><a href="about.html"><i data-lucide="user-round"></i> About</a></li>
-
-            <li><a href="blog.html"><i data-lucide="file-text"></i> Blog</a></li>
-
-            <li><a href="contact.html"><i data-lucide="mail"></i> Contact</a></li>
-            <!-- <li><a href="#">Home</a></li>
-            <li><a href="Features.html">Features</a></li>
-            <li><a href="#">Pricing</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li> -->
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html" class="nav_active">Contact</a></li>
         </ul>
         <div class="nav_cta">
             <button class="btn_outline">Log In</button>
-            <button class="btn_primary">Get Started</button>
+            <button class="btn_primary" onclick="location.href='pricing.html'">Get Started</button>
         </div>
     </nav>
 
-</body>
+    <section class="page_hero">
+        <div class="page_hero_inner">
+            <p class="section_label animate_fadein" style="--delay:0s">We'd love to hear from you</p>
+            <h1 class="animate_fadein" style="--delay:0.1s">Let's <span>talk</span></h1>
+            <p class="animate_fadein" style="--delay:0.25s">Whether you have a question about pricing, need a product demo, or just want to know if Stockly is right for your business — our team is ready to help.</p>
+        </div>
+    </section>
 
+    <!-- CONTACT MAIN SECTION -->
+    <section class="contact_section">
+
+        <!-- Left: Contact info -->
+        <div class="contact_info animate_slideup" style="--delay:0s">
+            <h2>Get in touch</h2>
+            <p>We typically respond within one business day. For urgent support, use our live chat (available in-app on Pro and Enterprise plans).</p>
+
+            <div class="contact_detail_list">
+                <div class="contact_detail">
+                    <div class="contact_detail_icon">📧</div>
+                    <div class="contact_detail_text">
+                        <strong>Email us</strong>
+                        <span>hello@stockly.in</span>
+                    </div>
+                </div>
+                <div class="contact_detail">
+                    <div class="contact_detail_icon">📞</div>
+                    <div class="contact_detail_text">
+                        <strong>Call us</strong>
+                        <span>+91 98765 43210 &nbsp;·&nbsp; Mon–Fri, 9am–6pm IST</span>
+                    </div>
+                </div>
+                <div class="contact_detail">
+                    <div class="contact_detail_icon">📍</div>
+                    <div class="contact_detail_text">
+                        <strong>Office</strong>
+                        <span>Sector 17, Chandigarh, Punjab — 160017</span>
+                    </div>
+                </div>
+                <div class="contact_detail">
+                    <div class="contact_detail_icon">💬</div>
+                    <div class="contact_detail_text">
+                        <strong>Live Chat</strong>
+                        <span>Available inside the app on Pro & Enterprise</span>
+                    </div>
+                </div>
+            </div>
+
+            <p class="contact_social_label">Follow us</p>
+            <div class="contact_socials">
+                <span class="social_chip">LinkedIn</span>
+                <span class="social_chip">Twitter / X</span>
+                <span class="social_chip" href="https://www.instagram.com/abhay__boparai" target="_blank" class="Instagram">Instagram</span>
+                <span class="social_chip">YouTube</span>
+            </div>
+        </div>
+
+        <!-- Right: Contact form -->
+        <div class="contact_form_wrap animate_slideup" style="--delay:0.1s">
+            <h3>Send us a message</h3>
+
+            <div class="form_row">
+                <div class="form_group">
+                    <label>First Name</label>
+                    <input type="text" placeholder="Abhay">
+                </div>
+                <div class="form_group">
+                    <label>Last Name</label>
+                    <input type="text" placeholder="Singh">
+                </div>
+            </div>
+
+            <div class="form_group">
+                <label>Email Address</label>
+                <input type="email" placeholder="you@company.com">
+            </div>
+
+            <div class="form_group">
+                <label>Company / Business Name</label>
+                <input type="text" placeholder="Your business name">
+            </div>
+
+            <div class="form_group">
+                <label>What can we help with?</label>
+                <select>
+                    <option value="" disabled selected>Select a topic</option>
+                    <option>Product Demo Request</option>
+                    <option>Pricing & Plans</option>
+                    <option>Technical Support</option>
+                    <option>Partnership Enquiry</option>
+                    <option>General Question</option>
+                </select>
+            </div>
+
+            <div class="form_group">
+                <label>Your Message</label>
+                <textarea placeholder="Tell us a little about your business and what you're looking for..."></textarea>
+            </div>
+
+            <button class="form_submit">Send Message →</button>
+        </div>
+
+    </section>
+
+    <!-- OFFICE / MAP STRIP -->
+    <div class="contact_map_strip">
+        <div class="contact_map_text animate_slideup" style="--delay:0s">
+            <h3>Visit our office</h3>
+            <p>We're based in Chandigarh, Punjab. If you're local, come meet the team — we'd love to show you Stockly in person over a cup of chai.</p>
+            <p style="margin-top:12px; font-size:14px; color:var(--gold); font-weight:600">Sector 17, Chandigarh — 160017</p>
+        </div>
+        <div class="contact_map_visual animate_slideup" style="--delay:0.1s">
+            📍
+        </div>
+    </div>
+
+    <section class="cta_section animate_fadein" style="--delay:0s">
+        <h2>Not ready to reach out yet?</h2>
+        <p>Explore the product first — start your free trial with no credit card required.</p>
+        <div class="cta_buttons">
+            <button class="btn_hero_primary" onclick="location.href='pricing.html'">Start Free Trial</button>
+            <button class="btn_hero_secondary" onclick="location.href='features.html'">See All Features →</button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <span class="footer_logo">Stock<em>ly</em></span>
+        <span class="footer_copy">© 2025 Stockly. All rights reserved.</span>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in_view'); observer.unobserve(e.target); } });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.animate_slideup').forEach(el => observer.observe(el));
+    </script>
+</body>
 </html>

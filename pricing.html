@@ -1,64 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Pricing — Stockly</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <script>
-        lucide.createIcons();
-    </script>
+    <div class="bg_blobs"><div class="blob blob_1"></div><div class="blob blob_2"></div><div class="blob blob_3"></div></div>
+    <div class="stars stars_small"></div><div class="stars stars_medium"></div><div class="stars stars_large"></div>
 
-    <!-- ─── BACKGROUND BLOBS ─── -->
-    <div class="bg_blobs">
-        <div class="blob blob_1"></div>
-        <div class="blob blob_2"></div>
-        <div class="blob blob_3"></div>
-    </div>
-
-    <!-- ─── STAR LAYERS ─── -->
-    <div class="stars stars_small"></div>
-    <div class="stars stars_medium"></div>
-    <div class="stars stars_large"></div>
-
-    <!-- ══════════════════════════════════════
-         NAVBAR
-    ══════════════════════════════════════ -->
     <nav class="nav_bar">
-        <div class="nav_logo">
-            <img src="Stockly.png" alt="Stockly logo">
-            <span>Stock<em>ly</em></span>
-        </div>
+        <div class="nav_logo"><img src="Stockly.png" alt="Stockly logo"><span>Stock<em>ly</em></span></div>
         <ul class="nav_links">
-            <li><a href="index.html"><i data-lucide="house"></i> Home</a></li>
-
-            <li><a href="service.html"><i data-lucide="briefcase-business"></i> Services</a></li>
-
-            <li><a href="Features.html"><i data-lucide="sparkles"></i> Features</a></li>
-
-            <li><a href="pricing.html"><i data-lucide="badge-dollar-sign"></i> Pricing</a></li>
-
-            <li><a href="about.html"><i data-lucide="user-round"></i> About</a></li>
-
-            <li><a href="blog.html"><i data-lucide="file-text"></i> Blog</a></li>
-
-            <li><a href="contact.html"><i data-lucide="mail"></i> Contact</a></li>
-            <!-- <li><a href="#">Home</a></li>
-            <li><a href="Features.html">Features</a></li>
-            <li><a href="#">Pricing</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li> -->
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html" class="nav_active">Pricing</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
         <div class="nav_cta">
-            <button class="btn_outline">Log In</button>
-            <button class="btn_primary">Get Started</button>
+            <button class="btn_outline" onclick="location.href='contact.html'">Log In</button>
+            <button class="btn_primary" onclick="location.href='contact.html'">Get Started</button>
         </div>
     </nav>
 
-</body>
+    <section class="page_hero">
+        <div class="page_hero_inner">
+            <p class="section_label animate_fadein" style="--delay:0s">Simple, honest pricing</p>
+            <h1 class="animate_fadein" style="--delay:0.1s">Plans that grow <span>with you</span></h1>
+            <p class="animate_fadein" style="--delay:0.25s">No hidden fees. No long-term lock-in. Start free and upgrade only when you're ready.</p>
+        </div>
+    </section>
 
+    <section class="pricing_section">
+        <div class="pricing_grid">
+            <div class="pricing_card animate_slideup" style="--delay:0s">
+                <div class="pricing_tier">Starter</div>
+                <div class="pricing_price">
+                    <span class="pricing_currency">₹</span>
+                    <span class="pricing_amount">0</span>
+                    <span class="pricing_period">/ month</span>
+                </div>
+                <p class="pricing_desc">Perfect for solo operators and small shops just getting started with digital inventory.</p>
+                <ul class="pricing_features">
+                    <li><span class="pf_check">✦</span> Up to 100 products</li>
+                    <li><span class="pf_check">✦</span> 1 user account</li>
+                    <li><span class="pf_check">✦</span> Basic stock tracking</li>
+                    <li><span class="pf_check">✦</span> Low stock alerts</li>
+                    <li><span class="pf_check">✦</span> CSV export</li>
+                    <li><span class="pf_muted">✗</span> Supplier management</li>
+                    <li><span class="pf_muted">✗</span> Advanced analytics</li>
+                    <li><span class="pf_muted">✗</span> AI forecasting</li>
+                </ul>
+                <button class="pricing_btn_outline" onclick="location.href='contact.html'">Get Started Free</button>
+            </div>
+
+            <div class="pricing_card pricing_card_featured animate_slideup" style="--delay:0.15s">
+                <div class="pricing_popular">Most Popular</div>
+                <div class="pricing_tier">Pro</div>
+                <div class="pricing_price">
+                    <span class="pricing_currency">₹</span>
+                    <span class="pricing_amount">1,499</span>
+                    <span class="pricing_period">/ month</span>
+                </div>
+                <p class="pricing_desc">For growing businesses that need full visibility, team access, and supplier management.</p>
+                <ul class="pricing_features">
+                    <li><span class="pf_check">✦</span> Unlimited products</li>
+                    <li><span class="pf_check">✦</span> Up to 5 user accounts</li>
+                    <li><span class="pf_check">✦</span> Real-time inventory tracking</li>
+                    <li><span class="pf_check">✦</span> Smart stock alerts</li>
+                    <li><span class="pf_check">✦</span> Supplier management</li>
+                    <li><span class="pf_check">✦</span> Full reports & analytics</li>
+                    <li><span class="pf_check">✦</span> Priority email support</li>
+                    <li><span class="pf_muted">✗</span> AI forecasting</li>
+                </ul>
+                <button class="pricing_btn_primary" onclick="location.href='contact.html'">Start Pro Trial</button>
+            </div>
+
+            <div class="pricing_card animate_slideup" style="--delay:0.3s">
+                <div class="pricing_tier">Enterprise</div>
+                <div class="pricing_price">
+                    <span class="pricing_amount" style="font-size:34px;letter-spacing:-1px">Custom</span>
+                </div>
+                <p class="pricing_desc">For large operations needing custom workflows, unlimited users, and dedicated support.</p>
+                <ul class="pricing_features">
+                    <li><span class="pf_check">✦</span> Everything in Pro</li>
+                    <li><span class="pf_check">✦</span> Unlimited users</li>
+                    <li><span class="pf_check">✦</span> Multi-warehouse support</li>
+                    <li><span class="pf_check">✦</span> AI demand forecasting</li>
+                    <li><span class="pf_check">✦</span> Barcode & QR integration</li>
+                    <li><span class="pf_check">✦</span> Dedicated account manager</li>
+                    <li><span class="pf_check">✦</span> Custom API access</li>
+                    <li><span class="pf_check">✦</span> SLA guarantee</li>
+                </ul>
+                <button class="pricing_btn_outline" onclick="location.href='contact.html'">Contact Sales</button>
+            </div>
+        </div>
+
+        <p class="pricing_trust animate_fadein" style="--delay:0.4s">
+            ✦ &nbsp;14-day free trial on all plans &nbsp;·&nbsp; No credit card required &nbsp;·&nbsp; Cancel anytime &nbsp;·&nbsp; Annual billing saves 20%
+        </p>
+    </section>
+
+    <section class="faq_section">
+        <p class="section_label" style="text-align:center">FAQ</p>
+        <h2 class="section_title">Common questions</h2>
+        <div class="faq_grid">
+            <div class="faq_item animate_slideup" style="--delay:0s">
+                <h4>Can I switch plans later?</h4>
+                <p>Yes — upgrade or downgrade anytime. Changes take effect at the start of your next billing cycle with no penalties.</p>
+            </div>
+            <div class="faq_item animate_slideup" style="--delay:0.1s">
+                <h4>Is there a setup fee?</h4>
+                <p>None. You can be up and running in under 3 minutes with no setup costs on any plan, including Enterprise.</p>
+            </div>
+            <div class="faq_item animate_slideup" style="--delay:0.2s">
+                <h4>What happens after the free trial?</h4>
+                <p>If you don't pick a plan, your account moves to the free Starter tier automatically — your data stays safe and accessible.</p>
+            </div>
+            <div class="faq_item animate_slideup" style="--delay:0.3s">
+                <h4>Do you offer annual billing?</h4>
+                <p>Yes — annual billing saves you 20% compared to monthly. Contact our team or switch from your account settings.</p>
+            </div>
+            <div class="faq_item animate_slideup" style="--delay:0s">
+                <h4>Is my data secure?</h4>
+                <p>All data is encrypted in transit and at rest. We follow SOC 2 security practices and never sell your business data.</p>
+            </div>
+            <div class="faq_item animate_slideup" style="--delay:0.1s">
+                <h4>Can I export my data?</h4>
+                <p>Yes — all plans include CSV export for products, movements, and reports. Enterprise plans also include API access.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta_section animate_fadein" style="--delay:0s">
+        <h2>Still not sure which plan fits?</h2>
+        <p>Our team is happy to walk you through the right plan for your exact business size and needs.</p>
+        <div class="cta_buttons">
+            <button class="btn_hero_primary" onclick="location.href='contact.html'">Talk to Our Team</button>
+            <button class="btn_hero_secondary" onclick="location.href='features.html'">See All Features →</button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <span class="footer_logo">Stock<em>ly</em></span>
+        <span class="footer_copy">© 2025 Stockly. All rights reserved.</span>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in_view'); observer.unobserve(e.target); } });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.animate_slideup').forEach(el => observer.observe(el));
+    </script>
+</body>
 </html>

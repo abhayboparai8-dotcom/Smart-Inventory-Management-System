@@ -1,64 +1,179 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Blog — Stockly</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <script>
-        lucide.createIcons();
-    </script>
+    <div class="bg_blobs"><div class="blob blob_1"></div><div class="blob blob_2"></div><div class="blob blob_3"></div></div>
+    <div class="stars stars_small"></div><div class="stars stars_medium"></div><div class="stars stars_large"></div>
 
-    <!-- ─── BACKGROUND BLOBS ─── -->
-    <div class="bg_blobs">
-        <div class="blob blob_1"></div>
-        <div class="blob blob_2"></div>
-        <div class="blob blob_3"></div>
-    </div>
-
-    <!-- ─── STAR LAYERS ─── -->
-    <div class="stars stars_small"></div>
-    <div class="stars stars_medium"></div>
-    <div class="stars stars_large"></div>
-
-    <!-- ══════════════════════════════════════
-         NAVBAR
-    ══════════════════════════════════════ -->
     <nav class="nav_bar">
-        <div class="nav_logo">
-            <img src="Stockly.png" alt="Stockly logo">
-            <span>Stock<em>ly</em></span>
-        </div>
+        <div class="nav_logo"><img src="Stockly.png" alt="Stockly logo"><span>Stock<em>ly</em></span></div>
         <ul class="nav_links">
-            <li><a href="index.html"><i data-lucide="house"></i> Home</a></li>
-
-            <li><a href="service.html"><i data-lucide="briefcase-business"></i> Services</a></li>
-
-            <li><a href="Features.html"><i data-lucide="sparkles"></i> Features</a></li>
-
-            <li><a href="pricing.html"><i data-lucide="badge-dollar-sign"></i> Pricing</a></li>
-
-            <li><a href="about.html"><i data-lucide="user-round"></i> About</a></li>
-
-            <li><a href="blog.html"><i data-lucide="file-text"></i> Blog</a></li>
-
-            <li><a href="contact.html"><i data-lucide="mail"></i> Contact</a></li>
-            <!-- <li><a href="#">Home</a></li>
-            <li><a href="Features.html">Features</a></li>
-            <li><a href="#">Pricing</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li> -->
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="blog.html" class="nav_active">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
         <div class="nav_cta">
-            <button class="btn_outline">Log In</button>
-            <button class="btn_primary">Get Started</button>
+            <button class="btn_outline" onclick="location.href='contact.html'">Log In</button>
+            <button class="btn_primary" onclick="location.href='pricing.html'">Get Started</button>
         </div>
     </nav>
 
-</body>
+    <section class="page_hero">
+        <div class="page_hero_inner">
+            <p class="section_label animate_fadein" style="--delay:0s">Insights & guides</p>
+            <h1 class="animate_fadein" style="--delay:0.1s">The Stockly <span>Blog</span></h1>
+            <p class="animate_fadein" style="--delay:0.25s">Practical guides, inventory tips, and business insights — written for operators, not theorists.</p>
+        </div>
+    </section>
 
+    <section class="blog_section">
+
+        <!-- Featured post -->
+        <div class="blog_grid" style="margin-bottom:24px">
+            <div class="blog_card_featured animate_slideup" style="--delay:0s">
+                <div class="blog_card_featured_img">📦</div>
+                <div class="blog_card_featured_body">
+                    <span class="blog_tag">Inventory Management</span>
+                    <h2 class="blog_title">The Hidden Cost of Manual Inventory Tracking — and How to Fix It</h2>
+                    <p class="blog_excerpt">Most small businesses underestimate how much time and money manual stock tracking actually costs. We broke down the numbers across 500 businesses — and the results were eye-opening. Here's what we found, and what you can do about it today.</p>
+                    <div class="blog_meta">
+                        <span>Abhay Boparai &nbsp;·&nbsp; June 12, 2025</span>
+                        <span>8 min read</span>
+                    </div>
+                    <a class="blog_read_link" href="#">Read article →</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Regular posts -->
+        <div class="blog_grid" style="margin-bottom:48px">
+            <div class="blog_card animate_slideup" style="--delay:0s">
+                <div class="blog_card_img img_navy">📊</div>
+                <div class="blog_card_body">
+                    <span class="blog_tag">Analytics</span>
+                    <h3 class="blog_title">5 Inventory Reports Every Business Should Run Monthly</h3>
+                    <p class="blog_excerpt">Most businesses run zero regular inventory reports. Here are the five that actually change purchasing decisions.</p>
+                    <div class="blog_meta">
+                        <span>Priya Sharma &nbsp;·&nbsp; May 28, 2025</span>
+                        <span>5 min read</span>
+                    </div>
+                    <a class="blog_read_link" href="#">Read article →</a>
+                </div>
+            </div>
+
+            <div class="blog_card animate_slideup" style="--delay:0.1s">
+                <div class="blog_card_img img_gold">🔔</div>
+                <div class="blog_card_body">
+                    <span class="blog_tag">Stock Alerts</span>
+                    <h3 class="blog_title">How to Set Reorder Points That Actually Work</h3>
+                    <p class="blog_excerpt">Setting reorder levels too high wastes capital. Too low means stockouts. Here's the formula that gets it right.</p>
+                    <div class="blog_meta">
+                        <span>Rohan Verma &nbsp;·&nbsp; May 14, 2025</span>
+                        <span>6 min read</span>
+                    </div>
+                    <a class="blog_read_link" href="#">Read article →</a>
+                </div>
+            </div>
+
+            <div class="blog_card animate_slideup" style="--delay:0.2s">
+                <div class="blog_card_img img_ivory">🤖</div>
+                <div class="blog_card_body">
+                    <span class="blog_tag">AI & Forecasting</span>
+                    <h3 class="blog_title">What AI Demand Forecasting Actually Means for Small Businesses</h3>
+                    <p class="blog_excerpt">AI forecasting isn't just for big enterprises. Here's how it works in practice — and when it's worth using.</p>
+                    <div class="blog_meta">
+                        <span>Arjun Kapoor &nbsp;·&nbsp; April 30, 2025</span>
+                        <span>7 min read</span>
+                    </div>
+                    <a class="blog_read_link" href="#">Read article →</a>
+                </div>
+            </div>
+
+            <div class="blog_card animate_slideup" style="--delay:0s">
+                <div class="blog_card_img img_navy">🏭</div>
+                <div class="blog_card_body">
+                    <span class="blog_tag">Supplier Management</span>
+                    <h3 class="blog_title">Building a Supplier Scorecard: A Practical Template</h3>
+                    <p class="blog_excerpt">How do you know which of your vendors is actually performing? This template makes it measurable.</p>
+                    <div class="blog_meta">
+                        <span>Neha Mehta &nbsp;·&nbsp; April 16, 2025</span>
+                        <span>4 min read</span>
+                    </div>
+                    <a class="blog_read_link" href="#">Read article →</a>
+                </div>
+            </div>
+
+            <div class="blog_card animate_slideup" style="--delay:0.1s">
+                <div class="blog_card_img img_gold">📈</div>
+                <div class="blog_card_body">
+                    <span class="blog_tag">Growth</span>
+                    <h3 class="blog_title">Scaling from 100 to 10,000 SKUs: What Changes and What Doesn't</h3>
+                    <p class="blog_excerpt">The inventory processes that work at 100 SKUs break at 1,000. Here's how to prepare before it happens.</p>
+                    <div class="blog_meta">
+                        <span>Rohan Verma &nbsp;·&nbsp; April 2, 2025</span>
+                        <span>9 min read</span>
+                    </div>
+                    <a class="blog_read_link" href="#">Read article →</a>
+                </div>
+            </div>
+
+            <div class="blog_card animate_slideup" style="--delay:0.2s">
+                <div class="blog_card_img img_ivory">🔄</div>
+                <div class="blog_card_body">
+                    <span class="blog_tag">Operations</span>
+                    <h3 class="blog_title">The Beginner's Guide to Stock Movement Tracking</h3>
+                    <p class="blog_excerpt">If you're not tracking how products move through your business, you're flying blind. Here's where to start.</p>
+                    <div class="blog_meta">
+                        <span>Priya Sharma &nbsp;·&nbsp; March 20, 2025</span>
+                        <span>5 min read</span>
+                    </div>
+                    <a class="blog_read_link" href="#">Read article →</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="blog_newsletter animate_slideup" style="--delay:0s">
+            <div class="blog_newsletter_text">
+                <h3>Get inventory insights in your inbox</h3>
+                <p>One practical article, every two weeks. No spam, unsubscribe anytime.</p>
+            </div>
+            <div class="blog_newsletter_form">
+                <input class="blog_newsletter_input" type="email" placeholder="your@email.com">
+                <button class="blog_newsletter_btn">Subscribe</button>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="cta_section animate_fadein" style="--delay:0s">
+        <h2>Put these insights into practice</h2>
+        <p>Start using Stockly free today — no credit card, no setup, no commitment.</p>
+        <div class="cta_buttons">
+            <button class="btn_hero_primary" onclick="location.href='pricing.html'">Start Free Trial</button>
+            <button class="btn_hero_secondary" onclick="location.href='features.html'">Explore Features →</button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <span class="footer_logo">Stock<em>ly</em></span>
+        <span class="footer_copy">© 2025 Stockly. All rights reserved.</span>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in_view'); observer.unobserve(e.target); } });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.animate_slideup').forEach(el => observer.observe(el));
+    </script>
+</body>
 </html>

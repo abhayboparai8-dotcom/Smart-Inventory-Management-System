@@ -1,64 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>About — Stockly</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <script>
-        lucide.createIcons();
-    </script>
+    <div class="bg_blobs"><div class="blob blob_1"></div><div class="blob blob_2"></div><div class="blob blob_3"></div></div>
+    <div class="stars stars_small"></div><div class="stars stars_medium"></div><div class="stars stars_large"></div>
 
-    <!-- ─── BACKGROUND BLOBS ─── -->
-    <div class="bg_blobs">
-        <div class="blob blob_1"></div>
-        <div class="blob blob_2"></div>
-        <div class="blob blob_3"></div>
-    </div>
-
-    <!-- ─── STAR LAYERS ─── -->
-    <div class="stars stars_small"></div>
-    <div class="stars stars_medium"></div>
-    <div class="stars stars_large"></div>
-
-    <!-- ══════════════════════════════════════
-         NAVBAR
-    ══════════════════════════════════════ -->
     <nav class="nav_bar">
-        <div class="nav_logo">
-            <img src="Stockly.png" alt="Stockly logo">
-            <span>Stock<em>ly</em></span>
-        </div>
+        <div class="nav_logo"><img src="Stockly.png" alt="Stockly logo"><span>Stock<em>ly</em></span></div>
         <ul class="nav_links">
-            <li><a href="index.html"><i data-lucide="house"></i> Home</a></li>
-
-            <li><a href="service.html"><i data-lucide="briefcase-business"></i> Services</a></li>
-
-            <li><a href="Features.html"><i data-lucide="sparkles"></i> Features</a></li>
-
-            <li><a href="pricing.html"><i data-lucide="badge-dollar-sign"></i> Pricing</a></li>
-
-            <li><a href="about.html"><i data-lucide="user-round"></i> About</a></li>
-
-            <li><a href="blog.html"><i data-lucide="file-text"></i> Blog</a></li>
-
-            <li><a href="contact.html"><i data-lucide="mail"></i> Contact</a></li>
-            <!-- <li><a href="#">Home</a></li>
-            <li><a href="Features.html">Features</a></li>
-            <li><a href="#">Pricing</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li> -->
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="about.html" class="nav_active">About</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
         <div class="nav_cta">
-            <button class="btn_outline">Log In</button>
-            <button class="btn_primary">Get Started</button>
+            <button class="btn_outline" onclick="location.href='contact.html'">Log In</button>
+            <button class="btn_primary" onclick="location.href='pricing.html'">Get Started</button>
         </div>
     </nav>
 
-</body>
+    <section class="page_hero">
+        <div class="page_hero_inner">
+            <p class="section_label animate_fadein" style="--delay:0s">Our story</p>
+            <h1 class="animate_fadein" style="--delay:0.1s">Built by people who <span>understand</span> inventory</h1>
+            <p class="animate_fadein" style="--delay:0.25s">Stockly was born from watching businesses lose money to stockouts and overstocking because their tools were built for accountants, not operators.</p>
+        </div>
+    </section>
 
+    <!-- MISSION -->
+    <section class="about_mission animate_slideup" style="--delay:0s">
+        <div class="about_mission_inner">
+            <div class="about_mission_text">
+                <span class="feature_block_tag">Mission</span>
+                <h2>Inventory intelligence for every business</h2>
+                <p>Most inventory software is either too simple to be useful or too complex to be usable. We built Stockly to sit exactly in between — powerful enough for serious operations, clean enough that your whole team will actually use it.</p>
+                <p>Our goal is simple: make real-time inventory visibility a standard capability for every small and medium business, not just enterprises with large IT budgets.</p>
+            </div>
+            <div class="about_mission_stats">
+                <div class="about_stat">
+                    <span class="about_stat_number">2026</span>
+                    <span class="about_stat_label">Founded</span>
+                </div>
+                <div class="about_stat">
+                    <span class="about_stat_number">10K+</span>
+                    <span class="about_stat_label">Businesses</span>
+                </div>
+                <div class="about_stat">
+                    <span class="about_stat_number">7</span>
+                    <span class="about_stat_label">Team members</span>
+                </div>
+                <div class="about_stat">
+                    <span class="about_stat_number">99.9%</span>
+                    <span class="about_stat_label">Uptime SLA</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VALUES -->
+    <section class="about_values_section">
+        <p class="section_label" style="text-align:center">What we stand for</p>
+        <h2 class="section_title">Our values</h2>
+        <div class="values_grid">
+            <div class="value_card animate_slideup" style="--delay:0s">
+                <div class="feature_icon">🎯</div>
+                <h3>Clarity over complexity</h3>
+                <p>Every feature we build must make your job simpler, not more complicated. If a screen needs a manual, it needs a redesign.</p>
+            </div>
+            <div class="value_card animate_slideup" style="--delay:0.1s">
+                <div class="feature_icon">🔒</div>
+                <h3>Your data, always yours</h3>
+                <p>We will never sell your business data. Your inventory records, supplier contacts, and sales history belong to you — full stop.</p>
+            </div>
+            <div class="value_card animate_slideup" style="--delay:0.2s">
+                <div class="feature_icon">🤝</div>
+                <h3>Real support, real people</h3>
+                <p>When something goes wrong, you reach a human — not a chatbot. Our support team understands inventory, not just software tickets.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="team_section">
+        <p class="section_label" style="text-align:center">The team</p>
+        <h2 class="section_title">People behind Stockly</h2>
+        <div class="team_grid">
+            <div class="team_card animate_slideup" style="--delay:0s">
+                <div class="team_avatar">AB</div>
+                <h4>Abhay Boparai</h4>
+                <span class="team_role">Founder & CEO</span>
+                <p>2 years in supply chain operations before starting Stockly.</p>
+            </div>
+           
+        </div>
+    </section>
+
+    <section class="cta_section animate_fadein" style="--delay:0s">
+        <h2>Want to join our team?</h2>
+        <p>We're always looking for sharp people who care about building great, useful products.</p>
+        <div class="cta_buttons">
+            <button class="btn_hero_primary" onclick="location.href='contact.html'">Get in Touch</button>
+            <button class="btn_hero_secondary" onclick="location.href='features.html'">Explore the Product →</button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <span class="footer_logo">Stock<em>ly</em></span>
+        <span class="footer_copy">© 2025 Stockly. All rights reserved.</span>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in_view'); observer.unobserve(e.target); } });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.animate_slideup').forEach(el => observer.observe(el));
+    </script>
+</body>
 </html>
